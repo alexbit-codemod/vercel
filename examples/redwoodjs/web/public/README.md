@@ -15,7 +15,7 @@ A file like `favicon.png` will be copied to `/dist/favicon.png`. A folder contai
 and
 
 ```
-<img src="/static-files/my-logo.jpg"> alt="Logo" />
+<img alt="Logo" src="/static-files/my-logo.jpg"> alt="Logo" />
 ```
 
 Behind the scenes, we are using Webpack's ["copy-webpack-plugin"](https://github.com/webpack-contrib/copy-webpack-plugin).
